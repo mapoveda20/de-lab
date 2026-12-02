@@ -16,7 +16,7 @@ uv sync --dev
 uv run pre-commit install
 uv run pytest -q
 ```
-
+---
 ## Estructura
 
 ```
